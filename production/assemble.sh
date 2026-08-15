@@ -63,7 +63,9 @@ faw()  { awk "BEGIN{printf \"%.3f\", $1}"; }   # float-awk one-liner helper
 # ---------------------------------------------------------------------------
 command -v "$FFMPEG_BIN"  >/dev/null 2>&1 || die "ffmpeg not found (set FFMPEG_BIN). Must be a full build with libx264+libfreetype, not a stripped-down one."
 command -v "$FFPROBE_BIN" >/dev/null 2>&1 || die "ffprobe not found (set FFPROBE_BIN)."
-"$FFMPEG_BIN" -hide_banner -encoders 2>/dev/null | grep -q libx264 || die "ffmpeg build has no libx264 encoder."
+# Capture output first: with pipefail, `| grep -q` can kill ffmpeg with
+# SIGPIPE on early match and fail the whole pipeline despite the match.
+enc="$("$FFMPEG_BIN" -hide_banner -encoders 2>/dev/null || true)"; grep -q libx264 <<<"$enc" || die "ffmpeg build has no libx264 encoder."
 
 # ---------------------------------------------------------------------------
 # Preflight: required input files
