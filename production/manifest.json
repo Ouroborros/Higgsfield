@@ -1,0 +1,63 @@
+{
+  "project": "EMFT Agentic AI Explainer",
+  "format": "9:16 vertical, 1080x1920, ~63s",
+  "generated": "2026-08-15",
+  "cdn_base": "https://d8j0ntlcm91z4.cloudfront.net/user_3HmKb6LwWrRIVWHWLqo3LJxo8cT",
+  "start_frames": {
+    "model": "nano_banana_2",
+    "scene01_hook": "1a830a0b-3e4d-41af-80b8-7291bf00db29",
+    "scene02_training_room": "02e94879-3c25-46e6-93f4-dc9c67f1f251",
+    "scene03_morning_briefing": "60f38467-e473-41f4-8379-7281df1db263",
+    "scene04_ai_dashboards": "ae43c079-4644-4d92-8811-ea8ce2c130b7",
+    "scene05_sales": "e2f7f27e-b468-4ad8-af76-93dd39edb652",
+    "scene06_hr": "5eb07739-3f1a-4624-886f-eef5fb9c84a8",
+    "scene07_finance": "2726a6b2-a026-4c7f-9419-d6477a9e2042",
+    "scene08_automation": "f754b93f-73f4-4e40-9fa5-9ca688eb82cd",
+    "scene09a_executive": "716c6358-dcad-4c61-a85a-e4a953705c21",
+    "scene09b_marketing": "ac22bfba-d06d-4f92-a155-8bf71fcec303",
+    "scene09c_operations": "f895782a-3f54-4ca6-a3f7-245154adf5bd",
+    "scene10_workshop": "968afe2d-baa4-4c0b-a723-cbd315ce76cd",
+    "scene11_navy_backdrop": "723bedbd-26db-4262-b62a-0c9ef62f56e4"
+  },
+  "video_clips": {
+    "model": "kling3_0",
+    "modes": {"pro_1080p": ["scene01", "scene08", "scene10"], "std_720p": ["scene02", "scene03", "scene04", "scene05", "scene06", "scene07", "scene09a", "scene09b", "scene09c"]},
+    "sound": "off",
+    "clips": {
+      "scene01": {"job_id": "ee4def32-68be-4ad6-bc45-35fede6030e2", "file": "hf_20260815_120544_ee4def32-68be-4ad6-bc45-35fede6030e2.mp4", "duration": 5},
+      "scene02": {"job_id": "cddb50a2-e650-461b-b692-8fa946c3e0f9", "file": "hf_20260815_120529_cddb50a2-e650-461b-b692-8fa946c3e0f9.mp4", "duration": 5},
+      "scene03": {"job_id": "56abb45d-13e4-4156-83b0-ab71312dd7b7", "file": "hf_20260815_120544_56abb45d-13e4-4156-83b0-ab71312dd7b7.mp4", "duration": 5},
+      "scene04": {"job_id": "fd26aabe-4d23-4f76-9c6d-76ecc19dbd90", "file": "hf_20260815_120529_fd26aabe-4d23-4f76-9c6d-76ecc19dbd90.mp4", "duration": 5},
+      "scene05": {"job_id": "8c607e6b-75fa-4b50-9c74-5408c4fd409f", "file": "hf_20260815_120529_8c607e6b-75fa-4b50-9c74-5408c4fd409f.mp4", "duration": 5},
+      "scene06": {"job_id": "3a4caca0-6746-43f8-9079-2687dcfed0eb", "file": "hf_20260815_120529_3a4caca0-6746-43f8-9079-2687dcfed0eb.mp4", "duration": 5},
+      "scene07": {"job_id": "f42d4669-3034-4817-9c56-d304098ec8ae", "file": "hf_20260815_120529_f42d4669-3034-4817-9c56-d304098ec8ae.mp4", "duration": 5},
+      "scene08": {"job_id": "564b4d31-6016-4666-bbc0-83443c8c469d", "file": "hf_20260815_120544_564b4d31-6016-4666-bbc0-83443c8c469d.mp4", "duration": 5},
+      "scene09a": {"job_id": "a12fafe6-8298-41be-8fbe-ef7cce5abf23", "file": "hf_20260815_120529_a12fafe6-8298-41be-8fbe-ef7cce5abf23.mp4", "duration": 3},
+      "scene09b": {"job_id": "2eb13705-566b-44d1-9d67-a6113757cabc", "file": "hf_20260815_120529_2eb13705-566b-44d1-9d67-a6113757cabc.mp4", "duration": 3},
+      "scene09c": {"job_id": "5f41acdb-5b13-4563-b220-609d32d60c2a", "file": "hf_20260815_120544_5f41acdb-5b13-4563-b220-609d32d60c2a.mp4", "duration": 3},
+      "scene10": {"job_id": "d9bf51d3-d551-4b95-b9c5-c08b15fbf755", "file": "hf_20260815_120529_d9bf51d3-d551-4b95-b9c5-c08b15fbf755.mp4", "duration": 5}
+    }
+  },
+  "voiceover": {
+    "model": "seed_audio",
+    "voice": "Grady (preset, male, middle-aged)",
+    "voice_id": "e2a2d2e6-9ed2-59cd-82af-feaa27f8a678",
+    "format": "wav 24kHz",
+    "lines": {
+      "vo01": {"job_id": "17f0a824-4987-4d05-b21a-dc4751ed7ade", "file": "hf_20260815_120551_17f0a824-4987-4d05-b21a-dc4751ed7ade.wav", "duration": 6.6},
+      "vo02": {"job_id": "b9a0d75b-2b4c-49e8-b298-07a3e9274745", "file": "hf_20260815_120551_b9a0d75b-2b4c-49e8-b298-07a3e9274745.wav", "duration": 5.35},
+      "vo03": {"job_id": "bd419677-57af-4a6b-acc2-e429587e4c25", "file": "hf_20260815_120551_bd419677-57af-4a6b-acc2-e429587e4c25.wav", "duration": 4.23},
+      "vo04": {"job_id": "c82e28e6-e625-4940-90c9-6e978ab61680", "file": "hf_20260815_120552_c82e28e6-e625-4940-90c9-6e978ab61680.wav", "duration": 4.21},
+      "vo05": {"job_id": "1ff4a7e1-0f14-4bac-9aae-38ef475ecacc", "file": "hf_20260815_120551_1ff4a7e1-0f14-4bac-9aae-38ef475ecacc.wav", "duration": 9.87},
+      "vo06": {"job_id": "fb4396ab-2cf5-47a0-97eb-2a3e9f01a780", "file": "hf_20260815_120551_fb4396ab-2cf5-47a0-97eb-2a3e9f01a780.wav", "duration": 8.18},
+      "vo07": {"job_id": "b4ac5941-aae6-4a3d-acdc-4ccfba3a9e13", "file": "hf_20260815_120551_b4ac5941-aae6-4a3d-acdc-4ccfba3a9e13.wav", "duration": 4.99},
+      "vo08": {"job_id": "c6c85943-f7e3-47da-bf95-516bc52db921", "file": "hf_20260815_120551_c6c85943-f7e3-47da-bf95-516bc52db921.wav", "duration": 6.89},
+      "vo09": {"job_id": "86bc8231-01ec-4150-9269-c3b4fd1a71a0", "file": "hf_20260815_120551_86bc8231-01ec-4150-9269-c3b4fd1a71a0.wav", "duration": 4.29},
+      "vo10": {"job_id": "429cd47a-8d9a-431f-b6ea-ead7e62c26aa", "file": "hf_20260815_120551_429cd47a-8d9a-431f-b6ea-ead7e62c26aa.wav", "duration": 3.2}
+    }
+  },
+  "notes": [
+    "Scene 11 logo overlay intentionally NOT AI-generated; logo-lockup.png must be overlaid manually or added to the repo (files were not available in this session).",
+    "All assembly runs in the Higgsfield sandbox because the session egress policy blocks the Higgsfield CDN locally."
+  ]
+}
