@@ -56,6 +56,17 @@
       "vo10": {"job_id": "429cd47a-8d9a-431f-b6ea-ead7e62c26aa", "file": "hf_20260815_120551_429cd47a-8d9a-431f-b6ea-ead7e62c26aa.wav", "duration": 3.2}
     }
   },
+  "final_deliverable": {
+    "file": "emft-explainer.mp4",
+    "media_id": "0517a73d-4079-4553-9ac4-d788e2098b7e",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HmKb6LwWrRIVWHWLqo3LJxo8cT/0517a73d-4079-4553-9ac4-d788e2098b7e.mp4",
+    "duration_s": 62.1,
+    "size_bytes": 36311368,
+    "resolution": "1080x1920",
+    "codec": "H.264 CRF18 + AAC 192k, faststart",
+    "qc_frame_scene01": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HmKb6LwWrRIVWHWLqo3LJxo8cT/c804efb3-b16e-4d73-87a5-b2c0594839eb.jpg",
+    "assembled": "Higgsfield sandbox (ffmpeg 5.1, dynamic VO-driven timeline, 0.3s xfades, loudnorm -16 LUFS)"
+  },
   "notes": [
     "Scene 11 logo overlay intentionally NOT AI-generated; logo-lockup.png must be overlaid manually or added to the repo (files were not available in this session).",
     "All assembly runs in the Higgsfield sandbox because the session egress policy blocks the Higgsfield CDN locally."
